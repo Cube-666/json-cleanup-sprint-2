@@ -3,6 +3,8 @@
 [![make.fun bounty](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 [![GitHub repo](https://img.shields.io/badge/GitHub-Cube--666%2Fjson--cleanup--sprint--2-181717?logo=github)](https://github.com/Cube-666/json-cleanup-sprint-2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/Cube-666/json-cleanup-sprint-2/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![make.fun reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/Cube-666/json-cleanup-sprint-2/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 
 A Node.js 22 program (standard library only) that reads a JSON array of
 objects from stdin, keeps the first record for each `id`, sorts the
